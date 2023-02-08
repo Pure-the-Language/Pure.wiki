@@ -8,9 +8,24 @@ As a scripting language, pure has the following features:
 
 ## Introduction
 
-[[Basic Usage]]
+### Basic Usage
 
-[[Create a library for use in Pure]]
+Download [BaseRepl] to get familiar with CSharp syntax and REPL with C#.
+
+Play with Pure just like BaseRepl (v0.0.1 [pre-release is available on [Itch.io](https://charles-zhang.itch.io/pure)).
+
+### Create a Library for Use in Pure
+
+The intended usage scenario of Pure is like this:
+
+* Pure provides a complete syntax and all of the standard features of .Net 7 runtime
+* On top of the basics, Pure provides some syntactic sugars and global utility methods (those features are optional when using **Purer**)
+* On top of that, Pure provides native support for library importing (using `Import()`) and scripting importing (using `Include()`)
+* When extending existing functionalities of Pure or simply developing libraries around re-usable code, a developer would write actual C# Class Library projects and expose those as DLLs for end consumption in Pure.
+
+A library is just any regular C# Net 7 DLL.
+
+Create a static class named `Main` - all static members will be available globally when using `Import()` in Pure. By default, when importing in Pure, all namespaces of the DLL module containing public classes will be imported.
 
 ### Who should use Pure
 
