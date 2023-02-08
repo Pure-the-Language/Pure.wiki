@@ -1,10 +1,14 @@
-Welcome to the Pure wiki!
-
-## Topics
+## Introduction
 
 [[Basic Usage]]
 
 [[Create a library for use in Pure]]
+
+### Who should use Pure
+
+* Programming Beginner
+* C# Veterans
+* Those looking for alternative to Python for automation.
 
 # Pure - The Scripting Language
 
