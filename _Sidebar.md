@@ -1,5 +1,6 @@
 <details>
   <summary>Table of Contents</summary>
 
-  [[Home]]
+  [Pure - The Scripting Language](#pure---the-scripting-language)
+
 </details>
